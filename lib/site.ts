@@ -6,8 +6,8 @@ export const site = {
   description:
     "Wedding planning, day coordination, Sangeet, corporate and private event planning in Sri Lanka by JADE Event Planners.",
   origin: process.env.SITE_URL || "http://localhost:3000",
-  email: "letscelebrate@jadeeventplanners.com",
-  phone: { label: "+94 70 345 0264", href: "tel:+94703450264" },
+  email: "hello@jadeevents.example",
+  phone: { label: "+94 70 000 0000", href: "tel:+94700000000" },
   /** International number without "+". Set only once JADE confirms WhatsApp. */
   whatsapp: null as string | null,
   /** Set once JADE confirms its base, for example "Colombo, Sri Lanka". */

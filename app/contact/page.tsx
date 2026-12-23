@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMeta({
   title: "Contact and Event Enquiries",
   description:
-    "Send an enquiry to JADE Events about your wedding, Sangeet, corporate event or private celebration in Sri Lanka, or call +94 70 345 0264.",
+    "Send an enquiry to JADE Events about your wedding, Sangeet, corporate event or private celebration in Sri Lanka, or connect with our planning team directly.",
   path: "/contact",
 });
 

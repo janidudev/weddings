@@ -153,7 +153,7 @@ test("server and limit errors offer another way to get in touch", async ({
   const alert = page.locator("[data-state=problem]");
   await expect(alert).toContainText("Your enquiry was not sent");
   await expect(
-    alert.getByRole("link", { name: "+94 70 345 0264" }),
+    alert.getByRole("link", { name: "+94 70 000 0000" }),
   ).toBeVisible();
   status = 429;
   error = "rate_limited";
