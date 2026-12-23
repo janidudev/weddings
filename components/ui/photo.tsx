@@ -15,7 +15,7 @@ type PhotoProps = {
   className?: string;
   captionClass?: string;
   tone?: "light" | "dark";
-  /** Use for the main image on the first screen only. */
+  /** Use for the main above-the-fold LCP image only. */
   eager?: boolean;
   /** Subtle ambient drift for full-bleed hero artwork. */
   drift?: boolean;
@@ -24,7 +24,8 @@ type PhotoProps = {
 const quality = 68;
 
 /**
- * Editorial photography frame with responsive sizing and optional art direction.
+ * Editorial photography frame with responsive sizing, instant WebP blur
+ * placeholders, and Next.js 16 preload support for LCP imagery.
  */
 export function Photo({
   image,
@@ -35,6 +36,10 @@ export function Photo({
   eager = false,
   drift = false,
 }: PhotoProps) {
+  const blurProps = image.blur
+    ? { placeholder: "blur" as const, blurDataURL: image.blur }
+    : {};
+
   const picture = {
     src: image.src,
     alt: image.alt,
@@ -42,10 +47,11 @@ export function Photo({
     height: image.height,
     sizes,
     quality,
+    decoding: "async" as const,
     style: { objectPosition: image.focal },
     className: drift ? "hero-drift" : undefined,
     ...(eager
-      ? { loading: "eager" as const, fetchPriority: "high" as const }
+      ? { preload: true as const, fetchPriority: "high" as const }
       : {}),
   };
 
@@ -55,7 +61,7 @@ export function Photo({
         {narrow ? (
           <ArtDirected picture={picture} narrow={narrow} />
         ) : (
-          <Image {...picture} alt={image.alt} />
+          <Image {...picture} {...blurProps} alt={image.alt} />
         )}
       </div>
     </figure>

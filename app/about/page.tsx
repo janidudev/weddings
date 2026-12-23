@@ -44,8 +44,10 @@ export default function AboutPage() {
             height={images.ceremonyGuests.height}
             sizes="100vw"
             quality={68}
-            loading="eager"
+            preload
             fetchPriority="high"
+            placeholder="blur"
+            blurDataURL={images.ceremonyGuests.blur}
             style={{ objectPosition: images.ceremonyGuests.focal }}
             className="hero-drift h-full w-full object-cover"
           />

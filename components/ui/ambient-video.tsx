@@ -38,9 +38,12 @@ export function AmbientVideo({ video }: { video: SiteVideo }) {
         alt=""
         fill
         sizes="100vw"
-        quality={68}
+        quality={60}
         loading="eager"
         fetchPriority="low"
+        decoding="async"
+        placeholder="blur"
+        blurDataURL={video.poster.blur}
         className="object-cover"
         aria-hidden="true"
       />

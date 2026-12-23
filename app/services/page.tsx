@@ -32,8 +32,10 @@ export default function ServicesPage() {
             height={images.chandelierStage.height}
             sizes="100vw"
             quality={68}
-            loading="eager"
+            preload
             fetchPriority="high"
+            placeholder="blur"
+            blurDataURL={images.chandelierStage.blur}
             style={{ objectPosition: images.chandelierStage.focal }}
             className="hero-drift h-full w-full object-cover"
           />

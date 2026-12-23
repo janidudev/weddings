@@ -117,10 +117,13 @@ export function Footer() {
                 alt={img.alt}
                 width={img.width}
                 height={img.height}
-                sizes="(min-width: 40rem) 220px, 160px"
-                quality={68}
+                sizes="(min-width: 40rem) 180px, 128px"
+                quality={60}
                 loading="eager"
                 fetchPriority="low"
+                decoding="async"
+                placeholder="blur"
+                blurDataURL={img.blur}
                 style={{ objectPosition: img.focal }}
               />
             </div>

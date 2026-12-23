@@ -64,8 +64,10 @@ export default async function EventPage({ params }: Props) {
             height={event.cover.height}
             sizes="100vw"
             quality={68}
-            loading="eager"
+            preload
             fetchPriority="high"
+            placeholder={event.cover.blur ? "blur" : "empty"}
+            blurDataURL={event.cover.blur || undefined}
             style={{ objectPosition: event.cover.focal }}
             className="hero-drift h-full w-full object-cover"
           />

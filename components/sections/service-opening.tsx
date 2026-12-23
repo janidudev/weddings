@@ -29,8 +29,10 @@ export function ServiceOpening({ service }: { service: Service }) {
             height={service.image.height}
             sizes="100vw"
             quality={68}
-            loading="eager"
+            preload
             fetchPriority="high"
+            placeholder="blur"
+            blurDataURL={service.image.blur}
             style={{ objectPosition: service.image.focal }}
             className="hero-drift h-full w-full object-cover"
           />

@@ -38,6 +38,9 @@ export function ServiceFeature({
             height={service.image.height}
             sizes={sizes}
             quality={68}
+            decoding="async"
+            placeholder="blur"
+            blurDataURL={service.image.blur}
             style={{ objectPosition: service.image.focal }}
             className="portal-media h-full w-full object-cover"
           />

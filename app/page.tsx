@@ -45,8 +45,10 @@ export default function HomePage() {
             height={images.mandapAisle.height}
             sizes="100vw"
             quality={68}
-            loading="eager"
+            preload
             fetchPriority="high"
+            placeholder="blur"
+            blurDataURL={images.mandapAisle.blur}
             style={{ objectPosition: images.mandapAisle.focal }}
             className="hero-drift h-full w-full object-cover"
           />
@@ -163,6 +165,9 @@ export default function HomePage() {
             height={images.floralTablescape.height}
             sizes="100vw"
             quality={68}
+            decoding="async"
+            placeholder="blur"
+            blurDataURL={images.floralTablescape.blur}
             style={{ objectPosition: images.floralTablescape.focal }}
             className="h-full w-full object-cover"
           />

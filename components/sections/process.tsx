@@ -61,6 +61,9 @@ export function Process() {
                   height={images.candlelitBanquet.height}
                   sizes="(min-width: 64rem) 36vw, 100vw"
                   quality={68}
+                  decoding="async"
+                  placeholder="blur"
+                  blurDataURL={images.candlelitBanquet.blur}
                   style={{ objectPosition: images.candlelitBanquet.focal }}
                 />
               </div>
