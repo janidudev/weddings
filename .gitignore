@@ -1,0 +1,10 @@
+.next/
+.next-*/
+node_modules/
+.env*
+!.env.example
+*.sqlite*
+*.tsbuildinfo
+next-env.d.ts
+test-results/
+playwright-report/

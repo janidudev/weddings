@@ -1,0 +1,15 @@
+export const routes = [
+  "/",
+  "/about",
+  "/services",
+  "/services/wedding-planning",
+  "/services/wedding-day-coordination",
+  "/services/pre-wedding-celebrations",
+  "/services/corporate-events",
+  "/services/private-celebrations",
+  "/portfolio",
+  "/testimonials",
+  "/faq",
+  "/contact",
+  "/privacy",
+];
